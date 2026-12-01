@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e5c96" />
+      <stop offset="55%" stop-color="#15416c" />
+      <stop offset="100%" stop-color="#0d2947" />
+    </linearGradient>
+    <linearGradient id="plumbobLeft" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#86efac" />
+      <stop offset="100%" stop-color="#22c55e" />
+    </linearGradient>
+    <linearGradient id="plumbobRight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#34d399" />
+      <stop offset="100%" stop-color="#059669" />
+    </linearGradient>
+    <linearGradient id="plumbobBottomLeft" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22c55e" />
+      <stop offset="100%" stop-color="#15803d" />
+    </linearGradient>
+    <linearGradient id="plumbobBottomRight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10b981" />
+      <stop offset="100%" stop-color="#065f46" />
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="46%" r="44%">
+      <stop offset="0%" stop-color="#4ade80" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#4ade80" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <rect width="512" height="512" rx="112" fill="url(#bgGrad)" />
+  <circle cx="256" cy="240" r="210" fill="url(#glow)" />
+
+  <!-- Cozy isometric house base -->
+  <g transform="translate(0, 26)">
+    <!-- Lawn diamond -->
+    <polygon points="256,336 410,398 256,458 102,398" fill="#3da35d" opacity="0.92" />
+    <polygon points="256,458 410,398 410,412 256,472" fill="#256d3d" />
+    <polygon points="256,458 102,398 102,412 256,472" fill="#2f854b" />
+
+    <!-- House left & right isometric walls -->
+    <polygon points="168,370 256,408 256,334 168,298" fill="#fef3c7" />
+    <polygon points="344,370 256,408 256,334 344,298" fill="#fde68a" />
+
+    <!-- Roof -->
+    <polygon points="154,302 256,248 256,338" fill="#e05a47" />
+    <polygon points="358,302 256,248 256,338" fill="#c04332" />
+
+    <!-- Warm glowing window & door -->
+    <polygon points="196,352 224,364 224,334 196,322" fill="#fbbf24" />
+    <polygon points="282,396 308,385 308,342 282,353" fill="#92400e" />
+  </g>
+
+  <!-- Iconic Faceted 3D Plumbob floating above -->
+  <g transform="translate(0, -18)">
+    <!-- Upper left facet -->
+    <polygon points="256,64 170,188 232,196" fill="#bbf7d0" />
+    <!-- Upper center-left facet -->
+    <polygon points="256,64 232,196 256,198" fill="url(#plumbobLeft)" />
+    <!-- Upper center-right facet -->
+    <polygon points="256,64 256,198 280,196" fill="url(#plumbobRight)" />
+    <!-- Upper right facet -->
+    <polygon points="256,64 280,196 342,188" fill="#10b981" />
+
+    <!-- Lower left facet -->
+    <polygon points="256,316 170,188 232,196" fill="url(#plumbobBottomLeft)" />
+    <!-- Lower center-left facet -->
+    <polygon points="256,316 232,196 256,198" fill="#16a34a" />
+    <!-- Lower center-right facet -->
+    <polygon points="256,316 256,198 280,196" fill="#059669" />
+    <!-- Lower right facet -->
+    <polygon points="256,316 280,196 342,188" fill="url(#plumbobBottomRight)" />
+
+    <!-- Crisp specular rim -->
+    <polygon
+      points="256,64 342,188 256,316 170,188"
+      fill="none"
+      stroke="#dcfce7"
+      stroke-width="4"
+      stroke-opacity="0.65"
+    />
+  </g>
+</svg>
